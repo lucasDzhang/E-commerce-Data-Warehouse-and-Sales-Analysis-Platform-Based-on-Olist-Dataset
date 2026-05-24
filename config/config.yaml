@@ -1,0 +1,13 @@
+database:
+  host: localhost
+  user: root
+  port: 3306
+  password: 123456
+  db: olist_db
+
+paths:
+  raw_data: ../data/raw
+  log: logs
+
+import:
+  chunk_size: 5000

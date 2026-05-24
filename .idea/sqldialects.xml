@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SqlDialectMappings">
+    <file url="file://$PROJECT_DIR$/sql/10sale_analysis.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/sql/ads/08create_ads.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/sql/ads/09data_validation.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/sql/dwd/04create_dwd_tables.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/sql/dwd/05data_cleaning_and_quality_control.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/sql/dws/06create_dws.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/sql/dws/07data_validation.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/sql/ods/00create_ods_table.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/sql/ods/03data_cleaning_structure_profiling.sql" dialect="MySQL" />
+    <file url="PROJECT" dialect="MySQL" />
+  </component>
+</project>
